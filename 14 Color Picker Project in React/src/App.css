@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+}
+
+body {
+  background-color: #f1f1f1;
+}
+
+.app {
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(20, 20, 30, 0.08);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 18px;
+  font-size: 20px;
+  color: #222;
+}
+
+.box {
+  width: 420px;
+  height: 320px;
+  border-radius: 8px;
+  margin: 0 auto 18px auto;
+  position: relative;
+  border: 1px solid #e6e6e6;
+  transition: box-shadow 0.15s ease;
+}
+
+.box-overlay {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  padding: 6px 10px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 6px;
+  font-weight: 600;
+  color: #111;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.label {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.color-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 360px;
+  height: 56px;
+}
+
+.color-box input {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  outline: none;
+}
+
+.hex {
+  flex: 1;
+  min-width: 110px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.preview {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.copy-btn {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.copy-btn:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.copied {
+  margin-top: 12px;
+  background: #222;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  animation: fade 1.2s ease forwards;
+}
+
+@keyframes fade {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}

@@ -1,0 +1,3 @@
+- [ ] Modify src/App.jsx to wrap img and box in a flex container for side-by-side layout
+- [ ] Update src/App.css to style the flex layout: set container to flex, adjust widths, spacing, and responsiveness
+- [ ] Test the UI by running the app to ensure proper display and responsiveness

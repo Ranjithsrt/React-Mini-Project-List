@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  color: #333;
+}
+
+body {
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+}
+
+.password-generator {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 50px;
+  width: 100%;
+  
+
+}
+
+.password-generator h1 {
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 24px;
+  margin-bottom: 50px;
+  color: #4caf50;
+}
+
+.input-group {
+  margin-bottom: 10px;
+
+}
+
+.input-group label {
+  display: block;
+  margin: 15px 0;
+  font-weight: bold;
+  text-transform: uppercase;
+   
+}
+
+.input-group input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.checkox-group {
+  display: flex;
+  align-items: center;
+ 
+}
+
+.checkbox-group input{
+  margin-right: 10px;
+  margin-top: 5px;
+}
+
+.checkox-group input[type="checkbox"] {
+  margin-right: 5px;
+    caret-color: #45a049;
+
+}
+
+.checkox-group label {
+  cursor: pointer;
+ 
+   
+}
+
+.input-group,
+.checkbox-group , .generate-button, .generated-password {
+  margin-bottom: 15px;
+   text-transform: uppercase;
+}
+
+.generate-button {
+  background-color: #4caf50;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.generate-button:hover {
+  background-color: #45a049;
+}
+
+.generated-password {
+  margin-top: 10px;
+  position: relative;
+}
+
+.generated-password input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.generated-password button {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  background-color: #4caf50;
+  color: #fff;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

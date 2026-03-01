@@ -1,0 +1,227 @@
+ [
+   {
+     "id": 1,
+     "title": "Spicy Delight",
+     "name": "Chicken Biryani",
+     "price": 180,
+     "category": "Main Course",
+     "food": "Non-Veg",
+     "image": "https://picsum.photos/200?random=1"
+   },
+   {
+     "id": 2,
+     "title": "South Indian Classic",
+     "name": "Masala Dosa",
+     "price": 90,
+     "category": "Breakfast",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=2"
+   },
+   {
+     "id": 3,
+     "title": "Street Favorite",
+     "name": "Pani Puri",
+     "price": 50,
+     "category": "Snacks",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=3"
+   },
+   {
+     "id": 4,
+     "title": "Creamy Treat",
+     "name": "Butter Chicken",
+     "price": 220,
+     "category": "Main Course",
+     "food": "Non-Veg",
+     "image": "https://picsum.photos/200?random=4"
+   },
+   {
+     "id": 5,
+     "title": "Healthy Bowl",
+     "name": "Veg Salad",
+     "price": 120,
+     "category": "Healthy",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=5"
+   },
+   {
+     "id": 6,
+     "title": "Cheesy Bite",
+     "name": "Cheese Pizza",
+     "price": 250,
+     "category": "Fast Food",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=6"
+   },
+   {
+     "id": 7,
+     "title": "Crispy Snack",
+     "name": "French Fries",
+     "price": 100,
+     "category": "Snacks",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=7"
+   },
+   {
+     "id": 8,
+     "title": "Indian Sweet",
+     "name": "Gulab Jamun",
+     "price": 80,
+     "category": "Dessert",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=8"
+   },
+   {
+     "id": 9,
+     "title": "Hot & Crispy",
+     "name": "Fried Chicken",
+     "price": 200,
+     "category": "Fast Food",
+     "food": "Non-Veg",
+     "image": "https://picsum.photos/200?random=9"
+   },
+   {
+     "id": 10,
+     "title": "Classic Rice",
+     "name": "Veg Fried Rice",
+     "price": 140,
+     "category": "Main Course",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=10"
+   },
+   {
+     "id": 11,
+     "title": "Spicy Roll",
+     "name": "Chicken Roll",
+     "price": 120,
+     "category": "Snacks",
+     "food": "Non-Veg",
+     "image": "https://picsum.photos/200?random=11"
+   },
+   {
+     "id": 12,
+     "title": "Morning Special",
+     "name": "Idli Sambar",
+     "price": 60,
+     "category": "Breakfast",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=12"
+   },
+   {
+     "id": 13,
+     "title": "Sweet Craving",
+     "name": "Chocolate Cake",
+     "price": 150,
+     "category": "Dessert",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=13"
+   },
+   {
+     "id": 14,
+     "title": "Punjabi Taste",
+     "name": "Paneer Butter Masala",
+     "price": 190,
+     "category": "Main Course",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=14"
+   },
+   {
+     "id": 15,
+     "title": "Quick Bite",
+     "name": "Veg Sandwich",
+     "price": 70,
+     "category": "Snacks",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=15"
+   },
+   {
+     "id": 16,
+     "title": "Sea Flavor",
+     "name": "Fish Curry",
+     "price": 230,
+     "category": "Main Course",
+     "food": "Non-Veg",
+     "image": "https://picsum.photos/200?random=16"
+   },
+   {
+     "id": 17,
+     "title": "Cooling Drink",
+     "name": "Mango Juice",
+     "price": 60,
+     "category": "Beverage",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=17"
+   },
+   {
+     "id": 18,
+     "title": "Hot Drink",
+     "name": "Filter Coffee",
+     "price": 40,
+     "category": "Beverage",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=18"
+   },
+   {
+     "id": 19,
+     "title": "Crunchy Treat",
+     "name": "Onion Pakoda",
+     "price": 50,
+     "category": "Snacks",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=19"
+   },
+   {
+     "id": 20,
+     "title": "Royal Dish",
+     "name": "Mutton Curry",
+     "price": 260,
+     "category": "Main Course",
+     "food": "Non-Veg",
+     "image": "https://picsum.photos/200?random=20"
+   },
+   {
+     "id": 21,
+     "title": "Light Meal",
+     "name": "Curd Rice",
+     "price": 90,
+     "category": "Main Course",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=21"
+   },
+   {
+     "id": 22,
+     "title": "Sweet South",
+     "name": "Payasam",
+     "price": 70,
+     "category": "Dessert",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=22"
+   },
+   {
+     "id": 23,
+     "title": "Spicy Gravy",
+     "name": "Chicken Curry",
+     "price": 210,
+     "category": "Main Course",
+     "food": "Non-Veg",
+     "image": "https://picsum.photos/200?random=23"
+   },
+   {
+     "id": 24,
+     "title": "Fast Combo",
+     "name": "Veg Burger",
+     "price": 110,
+     "category": "Fast Food",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=24"
+   },
+   {
+     "id": 25,
+     "title": "Evening Snack",
+     "name": "Samosa",
+     "price": 30,
+     "category": "Snacks",
+     "food": "Veg",
+     "image": "https://picsum.photos/200?random=25"
+   }
+ ]

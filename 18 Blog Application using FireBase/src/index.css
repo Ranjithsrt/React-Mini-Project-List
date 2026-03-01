@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
+@import "tailwindcss";
+
+@theme {
+   --font-inter: "Inter", sans-serif;
+}   
+
+@layer {
+   html {
+      @apply scroll-smooth;
+   }
+   body{
+      @apply bg-slate-50 text-slate-900 font-inter
+   }
+}
